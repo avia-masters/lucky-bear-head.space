@@ -1,0 +1,17 @@
+User-agent: *
+Allow: /
+Allow: /bonus.html
+Allow: /games.html
+Allow: /app.html
+Allow: /mirror.html
+Allow: /reviews.html
+Allow: /faq.html
+Allow: /vip.html
+Allow: /security.html
+
+Disallow: /images/
+Disallow: /*?*
+
+Sitemap: https://lucky-bear-head.space/sitemap.xml
+
+Host: lucky-bear-head.space
